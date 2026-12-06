@@ -8,11 +8,11 @@ export const projectStories = {
     flow: ['Press Option + Space', 'Choose a Space', 'Search or drag an item', 'Keep working'],
   },
   sceneflow: {
-    name: 'SceneFlow', category: 'Creative software / 2026–Present', headline: 'Storyboarding and footage matching for filmmakers.',
+    name: 'Timeline', category: 'Creative software / 2026–Present', headline: 'Storyboarding and footage matching for filmmakers.',
     problem: 'Turning a storyboard into an edit requires finding the footage for each shot and arranging clips in sequence.',
     built: 'I built a collaborative storyboarding canvas in Swift and SwiftUI for iPad and macOS, alongside an AI agent that connects the shot plan to footage in Google Drive and assembles an editable DaVinci Resolve timeline.',
     challenge: 'The agent matches footage to storyboard beats instead of filling every slot at any cost. Missing or low-confidence matches stay flagged as unshot, so the filmmaker can see what still needs to be captured.',
-    result: 'SceneFlow is in active development. The demonstrated workflow matches four of eight planned beats and creates a Resolve sequence with four linked video and audio clips. The remaining beats are flagged for follow-up.',
+    result: 'Timeline is in active development. The demonstrated workflow matches four of eight planned beats and creates a Resolve sequence with four linked video and audio clips. The remaining beats are flagged for follow-up.',
     flow: ['Storyboard & shot order', 'Google Drive footage', 'Agent matching', 'Editable Resolve timeline'],
   },
   'fccw-crm': {

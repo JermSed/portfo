@@ -41,6 +41,16 @@ function PhotoCard({ photo, index, onOpen, registerRef }) {
 export default function PhotoGallery({ items }) {
   const [openIndex, setOpenIndex] = useState(null);
   const photos = items?.filter(item => item.type !== 'video') ?? [];
+  const videos = items?.filter(item => item.type === 'video') ?? [];
+  // Spread both media types over the whole column flow, preserving their order.
+  const mixedItems = [];
+  let nextPhoto = 0;
+  let nextVideo = 0;
+  const total = photos.length + videos.length;
+  for (let i = 0; i < total; i += 1) {
+    const expectedVideos = Math.ceil(((i + 1) * videos.length) / total);
+    mixedItems.push(nextVideo < expectedVideos ? videos[nextVideo++] : photos[nextPhoto++]);
+  }
   const thumbRefs = useRef(new Map());
 
   const registerRef = useCallback((index, node) => {
@@ -71,7 +81,7 @@ export default function PhotoGallery({ items }) {
   return (
     <>
       <div className="photo-grid" aria-label="Media gallery">
-        {items.map((item) => item.type === 'video' ? (
+        {mixedItems.map((item) => item.type === 'video' ? (
           <figure className="photo-card" key={item.url}>
             <GalleryVideo src={item.url} title={item.title} />
             <figcaption className="photo-card-caption">

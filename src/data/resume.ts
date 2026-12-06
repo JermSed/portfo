@@ -69,7 +69,7 @@ export const profile: Profile = {
     github: 'https://github.com/jermsed',
   },
   summary:
-    "I'm studying Computer Engineering and Computer Science at USC. I've interned at Amazon, co-founded Tally, and led development with Code The Change. I'm currently building SceneFlow, a storyboarding and editing app for filmmakers. Outside of software, I enjoy hiking and photography.",
+    "I'm studying Computer Engineering and Computer Science at USC. I've interned at Amazon, co-founded Tally, and led development with Code The Change. I'm currently building Timeline, a storyboarding and editing app for filmmakers. Outside of software, I enjoy hiking and photography.",
 };
 
 export const workEntries: WorkEntry[] = [
@@ -157,7 +157,7 @@ export const projects: Project[] = [
     tech: ['macOS', 'Swift', 'SwiftUI'],
   },
   {
-    name: 'SceneFlow',
+    name: 'Timeline',
     description:
       'An AI agent that turns raw footage and a storyboard into an organized, editable DaVinci Resolve timeline.',
     tech: ['Swift', 'SwiftUI', 'AI Agents', 'DaVinci Resolve'],

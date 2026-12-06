@@ -15,7 +15,7 @@ export default function HomePage() {
     </header>
     <section className="personal-bio" aria-label="About Jeremy">
       <p>I’m studying Computer Engineering and Computer Science at USC. I’ve spent three summers as a software engineering intern at Amazon, co-founded Tally, and led development with Code The Change.</p>
-      <p>Currently, I’m building <Link href="/work/sceneflow" className="body-link">SceneFlow</Link>, a storyboarding app that matches footage to shots and assembles a DaVinci Resolve timeline. I also made <Link href="/work/buckit" className="body-link">Buckit</Link>, a floating file and link panel for Mac.</p>
+      <p>Currently, I’m building <Link href="/work/sceneflow" className="body-link">Timeline</Link>, a storyboarding app that matches footage to shots and assembles a DaVinci Resolve timeline. I also made <Link href="/work/buckit" className="body-link">Buckit</Link>, a floating file and link panel for Mac.</p>
       <p>Outside of software, I enjoy hiking and <Link href="/media" className="body-link">photography</Link>.</p>
     </section>
     <div className="page-section" id="projects"><ProjectsGrid items={projects} /></div>

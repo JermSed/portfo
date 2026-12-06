@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from 'next';
 import SiteFooter from '../components/SiteFooter';
 import SiteNav from '../components/SiteNav';
 import SandBackground from '../components/SandBackground';
+import CursorOrb from '../components/CursorOrb';
 import { profile } from '../data/resume';
 
 import './globals.css';
@@ -35,6 +36,7 @@ export default function RootLayout({
     <html lang="en" data-theme="light">
       <body>
         <SandBackground />
+        <CursorOrb />
         {/* Never trap a keyboard user in the chrome. */}
         <a href="#main" className="skip-link">
           Skip to content
