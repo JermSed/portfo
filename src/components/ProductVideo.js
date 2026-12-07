@@ -5,7 +5,7 @@ export default function ProductVideo({ hero = false, className, poster, src, lab
   const video = useRef(null);
   useEffect(() => {
     const media = video.current;
-    const card = media.closest('a');
+    const card = media.closest('.project-card, a');
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
     let visible = false, hovered = false, focused = false, paused = false;
     const update = () => {

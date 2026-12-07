@@ -1354,14 +1354,14 @@ footer { margin-top: 2rem !important; font-size: .75rem !important; }
 .project-tags { display:flex; flex-wrap:wrap; gap:.4rem; margin:1.2rem 0 1.5rem; padding:0; list-style:none; }
 .project-tags li { padding:.3rem .55rem; border:1px solid var(--border); border-radius:5px; font-size:.65rem; color:var(--text-secondary); }
 .case-study-label { display:flex; justify-content:space-between; font-size:.75rem; margin-top:auto; color:var(--text); }
-.project-case-link:hover .project-title-row > span { transform:translate(2px,-2px); }
-.project-case-link:hover h3 { text-decoration:underline; text-underline-offset:5px; }
-.project-case-link:focus-visible { outline:2px solid var(--focus-ring); outline-offset:-3px; border-radius:12px; }
+a.project-case-link:hover .project-title-row > span { transform:translate(2px,-2px); }
+a.project-case-link:hover h3 { text-decoration:underline; text-underline-offset:5px; }
+a.project-case-link:focus-visible { outline:2px solid var(--focus-ring); outline-offset:-3px; border-radius:12px; }
 :root:not([data-theme='dark']) .project-cover { --text-tertiary:#60646b; }
 :root:not([data-theme='dark']) .project-cover .scene-diagram span { color:var(--text-tertiary); border-color:var(--border); }
 :root:not([data-theme='dark']) .project-cover .scene-diagram b { color:var(--detail-color); }
 @media(max-width:700px) { .portfolio-projects { grid-template-columns:1fr; gap:1.4rem; } .project-cover { padding:1.4rem; } .project-summary { padding:1.3rem; } }
-@media(prefers-reduced-motion:reduce) { .project-case-link:hover .project-title-row > span { transform:none; } }
+@media(prefers-reduced-motion:reduce) { a.project-case-link:hover .project-title-row > span { transform:none; } }
 .buckit-download { display:inline-flex; align-items:center; justify-content:space-between; gap:2.5rem; padding:.9rem 1.2rem; background:var(--text); color:var(--bg); border:1px solid var(--text); border-radius:5px; font-family:theme('fontFamily.sans'); font-size:.95rem; text-decoration:none; }
 .buckit-download:hover { background:var(--accent); border-color:var(--accent); color:#fff; }
 .buckit-requirements { font-family:theme('fontFamily.sans'); font-size:.8rem; color:var(--text-tertiary); margin-top:.85rem; }
@@ -1522,7 +1522,7 @@ body { isolation: isolate; }
 .project-cover, :root:not([data-theme='dark']) .project-cover { background: var(--bg-subtle); --text-tertiary: inherit; --detail-color: var(--accent); }
 .project-summary { padding: 1.6rem 1.5rem; }
 .project-summary .project-subtitle { color: var(--text-secondary); line-height: 1.65; }
-.project-case-link:hover h3 { text-decoration: none; color: var(--accent); }
+a.project-case-link:hover h3 { text-decoration: none; color: var(--accent); }
 .portfolio-project { transition: border-color .2s ease; }
 .portfolio-project:hover { border-color: var(--border-strong); }
 .work-first-hero h1 span { font-family: inherit; font-style: normal; font-weight: inherit; }
